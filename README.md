@@ -17,7 +17,7 @@ The best way to reach me is by email: [lhungen@gmail.com](mailto:lhungen@gmail.c
 ## Featured projects
 
 ### [AWS E-Commerce Analytics Pipeline](https://github.com/Liao993/aws-ecommerce-analytics)
-Takes Brazilian e-commerce orders from raw CSV files to a Streamlit dashboard. Great Expectations stops bad files before they reach the warehouse, dbt tests check the models afterwards, and dbt snapshots keep customer and seller history.
+Takes Brazilian e-commerce orders from raw CSV files to a Streamlit dashboard. Great Expectations stops bad files before they reach the warehouse, dbt tests check the models afterwards, and dbt snapshots keep customer and seller history. In this data, 9% of on-time orders got 1 or 2 stars, against 68% of those delivered 4 to 7 days late.
 <br>`AWS Glue` `PySpark` `Redshift` `dbt` `Airflow` `Great Expectations` `Terraform`
 
 ### [FMCG Lakehouse on Databricks](https://github.com/Liao993/fmcg-medallion-pipeline-databricks)
@@ -25,7 +25,7 @@ Simulates an acquisition: a new subsidiary's daily sales are merged into the par
 <br>`Databricks` `PySpark` `Delta Lake` `S3` `SQL`
 
 ### [Hotel Bookings ELT Pipeline](https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro)
-Models 119,000+ bookings into a star schema with dbt, with Soda quality checks on the raw data before anything is transformed. In this data, bookings made more than 90 days ahead were cancelled 51% of the time, against 19% for those made within 30 days.
+Models 119,000+ bookings into a star schema with dbt, with Soda quality checks placed before and after the transformation. In this data, bookings made more than 90 days ahead were cancelled 51% of the time, against 19% for those made within 30 days.
 <br>`BigQuery` `dbt` `Airflow` `Astronomer Cosmos` `Soda`
 
 ### [Public Health ELT Pipeline](https://github.com/Liao993/airflow-bigquery-elt-pipeline)
@@ -37,7 +37,7 @@ Loads 1M+ health records into BigQuery and builds reporting views for five count
 | Project | What it covers | Tools |
 | :--- | :--- | :--- |
 | [Bike Sales Dashboard](https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit) | Interactive dashboard over 100,000 sales, by customer, year and region | Streamlit, Plotly, Pandas |
-| [Employee Performance Analysis](https://github.com/Liao993/Employment_Performance_SQL) | Pay, workload and retention questions answered with CTEs and window functions over 100,000 employee records | SQL, DuckDB |
+| [Employee Performance Analysis](https://github.com/Liao993/Employment_Performance_SQL) | Common workplace assumptions tested on 100,000 practice records. Job title relates to pay far more than education does | SQL, DuckDB |
 | [Medical Insurance Costs](case-studies/machine-learning.md#medical-insurance-costs) | Regression model with an R² of 0.87. Smoking is the strongest cost driver | R |
 | [Diabetes Risk](case-studies/machine-learning.md#diabetes-risk) | Four classifiers compared on imbalanced clinical data | Python, scikit-learn |
 | [Wine Quality](case-studies/machine-learning.md#wine-quality) | Multi-class prediction, with a focus on overfitting and rare classes | Python, scikit-learn |
