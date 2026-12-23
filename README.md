@@ -25,7 +25,7 @@ Merges an acquired company's daily sales into its parent's monthly reporting. Ea
 <br>`Databricks` `PySpark` `Delta Lake` `S3` `SQL`
 
 ### [Hotel Bookings ELT Pipeline](https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro)
-Models 119,000+ bookings into a star schema, with Soda quality checks before and after transformation. In this data, bookings made more than 90 days ahead were cancelled 51% of the time, against 19% for those made within 30 days.
+Models 119,000+ bookings into a star schema with dbt, with Soda quality checks on the raw data before anything is transformed. In this data, bookings made more than 90 days ahead were cancelled 51% of the time, against 19% for those made within 30 days.
 <br>`BigQuery` `dbt` `Airflow` `Astronomer Cosmos` `Soda`
 
 ### [Public Health ELT Pipeline](https://github.com/Liao993/airflow-bigquery-elt-pipeline)
