@@ -6,13 +6,13 @@ I turn scattered, messy data into pipelines, models and dashboards people can tr
 
 [LinkedIn](https://www.linkedin.com/in/hn-liao) · [Medium](https://medium.com/@lhungen) · [Email](mailto:lhungen@gmail.com)
 
-## What I can help with
+## What I do
 
-- **Bringing your data together:** pipelines that load from files, APIs and cloud storage into one warehouse, on AWS, GCP or Databricks.
+- **Bringing data together:** pipelines that load from files, APIs and cloud storage into one warehouse, on AWS, GCP or Databricks.
 - **Making numbers trustworthy:** dbt models, clear data modeling, and automated quality checks before and after each transformation.
 - **Replacing manual reporting:** scheduled data and Streamlit, Tableau or Power BI dashboards instead of spreadsheets rebuilt by hand.
 
-Have a data problem like one of these? [Email me](mailto:lhungen@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/hn-liao) with a short description of it.
+The best way to reach me is by email: [lhungen@gmail.com](mailto:lhungen@gmail.com).
 
 ## Featured projects
 
@@ -21,7 +21,7 @@ Takes Brazilian e-commerce orders from raw CSV files to a Streamlit dashboard. G
 <br>`AWS Glue` `PySpark` `Redshift` `dbt` `Airflow` `Great Expectations` `Terraform`
 
 ### [FMCG Lakehouse on Databricks](https://github.com/Liao993/fmcg-medallion-pipeline-databricks)
-Merges an acquired company's daily sales into its parent's monthly reporting. Each incremental run recalculates only the months that changed and is safe to rerun. The scenario and data come from Codebasics.
+Simulates an acquisition: a new subsidiary's daily sales are merged into the parent company's monthly reporting. Each incremental run recalculates only the months that changed and is safe to rerun.
 <br>`Databricks` `PySpark` `Delta Lake` `S3` `SQL`
 
 ### [Hotel Bookings ELT Pipeline](https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro)
