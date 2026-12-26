@@ -16,6 +16,10 @@ The best way to reach me is by email: [lhungen@gmail.com](mailto:lhungen@gmail.c
 
 ## Featured projects
 
+### [Personal Finance Data Platform](https://github.com/Liao993/personal-finance-data-platform) ⭐ most complete
+A platform I built and run monthly for my household finances. Bank statement PDFs, input forms and a Google Sheet load into PostgreSQL, dbt turns them into a tested model behind Streamlit dashboards, and an offline AI chat picks from defined metrics without ever writing SQL or amounts. It has versioned migrations, separate dev and prod setups, CI on pull requests and backups. [Watch the 73-second demo](https://github.com/Liao993/personal-finance-data-platform/blob/main/media/demo.mp4) (invented data).
+<br>`PostgreSQL` `dbt` `Docker` `GitHub Actions` `Streamlit` `llama.cpp`
+
 ### [AWS E-Commerce Analytics Pipeline](https://github.com/Liao993/aws-ecommerce-analytics)
 Takes Brazilian e-commerce orders from raw CSV files to a Streamlit dashboard. Great Expectations stops bad files before they reach the warehouse, dbt tests check the models afterwards, and dbt snapshots keep customer and seller history. In this data, 9% of on-time orders got 1 or 2 stars, against 68% of those delivered 4 to 7 days late.
 <br>`AWS Glue` `PySpark` `Redshift` `dbt` `Airflow` `Great Expectations` `Terraform`
@@ -44,9 +48,10 @@ Loads 1M+ health records into BigQuery and builds reporting views for five count
 
 ## Skills
 
-- **Data engineering:** dbt Core, Airflow (Astro, Cosmos), Spark, AWS Glue, incremental loading, dimensional modeling
+- **Data engineering:** dbt Core, PostgreSQL, Airflow (Astro, Cosmos), Spark, AWS Glue, incremental loading, dimensional modeling
 - **Languages:** SQL, Python (Pandas, Pydantic), R, Bash
-- **Cloud and infrastructure:** AWS (S3, Glue, Redshift, Lambda, EC2, IAM), GCP (BigQuery, Cloud Storage), Databricks, Terraform, Docker, Git
+- **Cloud and infrastructure:** AWS (S3, Glue, Redshift, Lambda, EC2, IAM), GCP (BigQuery, Cloud Storage), Databricks, Terraform, Docker, Git, GitHub Actions
+- **AI engineering:** local LLMs (llama.cpp), embedding search, semantic layer (MetricFlow), evaluation with question sets
 - **Analytics and BI:** Streamlit, Tableau, Power BI, Plotly
 
 ## Writing
