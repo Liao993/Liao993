@@ -70,7 +70,7 @@ I built this platform and use it every month to run my household finances. It re
 <td colspan="2">
 <a href="https://github.com/Liao993/trippilot"><img src="assets/cards/trippilot.svg" alt="Rental listings and train stations from 60 cities go through raw, clean and ready layers to show how close each rental is to a train. An AI travel assistant comes next" width="100%"></a>
 <h3><a href="https://github.com/Liao993/trippilot">TripPilot: Travel Data Platform</a></h3>
-Where should you stay in a new city? TripPilot brings 1 million+ rental listings from 60 cities into one tested model, and shows how close each one is to a train, the main station and the airport. The data platform is live, and an AI assistant that answers from it comes next.
+Where should you stay in a new city? TripPilot brings 1 million+ short-term rental listings from 60 cities into one tested model, and shows how close each one is to a train, the main station and the airport. The data platform is live, and an AI assistant that answers from it comes next.
 <br><br>
 <b>Tools:</b> Databricks, Spark, Delta Lake, dbt, GitHub Actions
 </td>
