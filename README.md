@@ -13,21 +13,21 @@
 <tr>
 <td width="33%" valign="top">
 <img src="assets/cards/data-engineering.svg" alt="Files flowing into a database" width="100%">
-<h3>Data engineering</h3>
+<br><b>Data engineering</b><br>
 I bring data from files, APIs and cloud storage into one place, automatically.
-<br><br><b>See it:</b> <a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Pipeline</a>
+<br><br><b>See it:</b><br><a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Pipeline</a>
 </td>
 <td width="33%" valign="top">
 <img src="assets/cards/analytics-engineering.svg" alt="Linked tables with a passed check" width="100%">
-<h3>Analytics engineering</h3>
+<br><b>Analytics engineering</b><br>
 I turn raw tables into tested models, so everyone works from the same numbers.
-<br><br><b>See it:</b> <a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Platform</a>
+<br><br><b>See it:</b><br><a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Platform</a>
 </td>
 <td width="33%" valign="top">
 <img src="assets/cards/data-analysis.svg" alt="A person reading a dashboard" width="100%">
-<h3>Data analysis</h3>
+<br><b>Data analysis</b><br>
 I find the answer in the data and show it in a clear dashboard.
-<br><br><b>See it:</b> <a href="https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit">Bike Sales Dashboard</a>
+<br><br><b>See it:</b><br><a href="https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit">Bike Sales Dashboard</a>
 </td>
 </tr>
 </table>
@@ -112,12 +112,14 @@ I find the answer in the data and show it in a clear dashboard.
 
 I built this platform and use it every month to run my household finances. It reads bank statements, tests every number, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
 
+<p>
 <img src="assets/chips/postgresql.svg" alt="PostgreSQL" height="28">
 <img src="assets/chips/dbt.svg" alt="dbt" height="28">
 <img src="assets/chips/docker.svg" alt="Docker" height="28">
 <img src="assets/chips/github-actions.svg" alt="GitHub Actions" height="28">
 <img src="assets/chips/streamlit.svg" alt="Streamlit" height="28">
 <img src="assets/chips/local-llm.svg" alt="Local LLMs" height="28">
+</p>
 
 <table>
 <tr>
