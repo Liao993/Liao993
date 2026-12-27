@@ -7,6 +7,8 @@
 <a href="https://substack.com/@ourdatajourney"><img src="assets/links/substack.svg" alt="Substack" height="38"></a>
 <a href="mailto:lhungen@gmail.com"><img src="assets/links/email.svg" alt="Email" height="38"></a>
 
+---
+
 ## What I do
 
 <table>
@@ -32,119 +34,83 @@ I find the answer in the data and show it in a clear dashboard.
 </tr>
 </table>
 
+---
+
 ## Skills
 
 <table>
 <tr>
 <td width="26%"><b>Languages</b></td>
 <td>
-<img src="assets/chips/sql.svg" alt="SQL" height="28">
-<img src="assets/chips/python.svg" alt="Python" height="28">
-<img src="assets/chips/r.svg" alt="R" height="28">
-<img src="assets/chips/bash.svg" alt="Bash" height="28">
+<img src="assets/icons/sql.svg" alt="" width="16" height="16">&nbsp;SQL &nbsp;&nbsp; <img src="assets/icons/python.svg" alt="" width="16" height="16">&nbsp;Python &nbsp;&nbsp; <img src="assets/icons/r.svg" alt="" width="16" height="16">&nbsp;R &nbsp;&nbsp; <img src="assets/icons/bash.svg" alt="" width="16" height="16">&nbsp;Bash
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Pipelines</b></td>
 <td>
-<img src="assets/chips/airflow.svg" alt="Airflow" height="28">
-<img src="assets/chips/spark.svg" alt="Spark" height="28">
-<img src="assets/chips/glue.svg" alt="AWS Glue" height="28">
-<img src="assets/chips/pydantic.svg" alt="Pydantic" height="28">
+<img src="assets/icons/airflow.svg" alt="" width="16" height="16">&nbsp;Airflow &nbsp;&nbsp; <img src="assets/icons/spark.svg" alt="" width="16" height="16">&nbsp;Spark &nbsp;&nbsp; <img src="assets/icons/glue.svg" alt="" width="16" height="16">&nbsp;AWS&nbsp;Glue &nbsp;&nbsp; <img src="assets/icons/pydantic.svg" alt="" width="16" height="16">&nbsp;Pydantic
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Modeling and testing</b></td>
 <td>
-<img src="assets/chips/dbt.svg" alt="dbt" height="28">
-<img src="assets/chips/modeling.svg" alt="Data modeling" height="28">
-<img src="assets/chips/great-expectations.svg" alt="Great Expectations" height="28">
-<img src="assets/chips/soda.svg" alt="Soda" height="28">
+<img src="assets/icons/dbt.svg" alt="" width="16" height="16">&nbsp;dbt &nbsp;&nbsp; <img src="assets/icons/modeling.svg" alt="" width="16" height="16">&nbsp;Data&nbsp;modeling &nbsp;&nbsp; <img src="assets/icons/great-expectations.svg" alt="" width="16" height="16">&nbsp;Great&nbsp;Expectations &nbsp;&nbsp; <img src="assets/icons/soda.svg" alt="" width="16" height="16">&nbsp;Soda
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Databases and warehouses</b></td>
 <td>
-<img src="assets/chips/postgresql.svg" alt="PostgreSQL" height="28">
-<img src="assets/chips/bigquery.svg" alt="BigQuery" height="28">
-<img src="assets/chips/redshift.svg" alt="Redshift" height="28">
-<img src="assets/chips/databricks.svg" alt="Databricks" height="28">
-<img src="assets/chips/delta-lake.svg" alt="Delta Lake" height="28">
-<img src="assets/chips/duckdb.svg" alt="DuckDB" height="28">
+<img src="assets/icons/postgresql.svg" alt="" width="16" height="16">&nbsp;PostgreSQL &nbsp;&nbsp; <img src="assets/icons/bigquery.svg" alt="" width="16" height="16">&nbsp;BigQuery &nbsp;&nbsp; <img src="assets/icons/redshift.svg" alt="" width="16" height="16">&nbsp;Redshift &nbsp;&nbsp; <img src="assets/icons/databricks.svg" alt="" width="16" height="16">&nbsp;Databricks &nbsp;&nbsp; <img src="assets/icons/delta-lake.svg" alt="" width="16" height="16">&nbsp;Delta&nbsp;Lake &nbsp;&nbsp; <img src="assets/icons/duckdb.svg" alt="" width="16" height="16">&nbsp;DuckDB
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Dashboards</b></td>
 <td>
-<img src="assets/chips/streamlit.svg" alt="Streamlit" height="28">
-<img src="assets/chips/tableau.svg" alt="Tableau" height="28">
-<img src="assets/chips/power-bi.svg" alt="Power BI" height="28">
-<img src="assets/chips/plotly.svg" alt="Plotly" height="28">
-<img src="assets/chips/pandas.svg" alt="Pandas" height="28">
+<img src="assets/icons/streamlit.svg" alt="" width="16" height="16">&nbsp;Streamlit &nbsp;&nbsp; <img src="assets/icons/tableau.svg" alt="" width="16" height="16">&nbsp;Tableau &nbsp;&nbsp; <img src="assets/icons/power-bi.svg" alt="" width="16" height="16">&nbsp;Power&nbsp;BI &nbsp;&nbsp; <img src="assets/icons/plotly.svg" alt="" width="16" height="16">&nbsp;Plotly &nbsp;&nbsp; <img src="assets/icons/pandas.svg" alt="" width="16" height="16">&nbsp;Pandas
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Cloud and DevOps</b></td>
 <td>
-<img src="assets/chips/aws.svg" alt="AWS" height="28">
-<img src="assets/chips/google-cloud.svg" alt="Google Cloud" height="28">
-<img src="assets/chips/terraform.svg" alt="Terraform" height="28">
-<img src="assets/chips/docker.svg" alt="Docker" height="28">
-<img src="assets/chips/github-actions.svg" alt="GitHub Actions" height="28">
+<img src="assets/icons/aws.svg" alt="" width="16" height="16">&nbsp;AWS &nbsp;&nbsp; <img src="assets/icons/google-cloud.svg" alt="" width="16" height="16">&nbsp;Google&nbsp;Cloud &nbsp;&nbsp; <img src="assets/icons/terraform.svg" alt="" width="16" height="16">&nbsp;Terraform &nbsp;&nbsp; <img src="assets/icons/docker.svg" alt="" width="16" height="16">&nbsp;Docker &nbsp;&nbsp; <img src="assets/icons/github-actions.svg" alt="" width="16" height="16">&nbsp;GitHub&nbsp;Actions
 </td>
 </tr>
 <tr>
 <td width="26%"><b>AI and machine learning</b></td>
 <td>
-<img src="assets/chips/local-llm.svg" alt="Local LLMs" height="28">
-<img src="assets/chips/semantic-layer.svg" alt="Semantic layer" height="28">
-<img src="assets/chips/llm-evaluation.svg" alt="LLM evaluation" height="28">
-<img src="assets/chips/scikit-learn.svg" alt="scikit-learn" height="28">
+<img src="assets/icons/local-llm.svg" alt="" width="16" height="16">&nbsp;Local&nbsp;LLMs &nbsp;&nbsp; <img src="assets/icons/semantic-layer.svg" alt="" width="16" height="16">&nbsp;Semantic&nbsp;layer &nbsp;&nbsp; <img src="assets/icons/llm-evaluation.svg" alt="" width="16" height="16">&nbsp;LLM&nbsp;evaluation &nbsp;&nbsp; <img src="assets/icons/scikit-learn.svg" alt="" width="16" height="16">&nbsp;scikit-learn
 </td>
 </tr>
 </table>
 
+---
+
 ## Featured projects
 
-<a href="https://github.com/Liao993/personal-finance-data-platform"><img src="assets/cards/personal-finance.svg" alt="Bank statements flow into a database, tested models, a dashboard and an AI chat" width="100%"></a>
-
-### [Personal Finance Data Platform](https://github.com/Liao993/personal-finance-data-platform)
-
-I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
-
-<p>
-<img src="assets/chips/postgresql.svg" alt="PostgreSQL" height="28">
-<img src="assets/chips/dbt.svg" alt="dbt" height="28">
-<img src="assets/chips/docker.svg" alt="Docker" height="28">
-<img src="assets/chips/github-actions.svg" alt="GitHub Actions" height="28">
-<img src="assets/chips/streamlit.svg" alt="Streamlit" height="28">
-<img src="assets/chips/local-llm.svg" alt="Local LLMs" height="28">
-</p>
-
 <table>
+<tr>
+<td colspan="2">
+<a href="https://github.com/Liao993/personal-finance-data-platform"><img src="assets/cards/personal-finance.svg" alt="Bank statements flow into a database, tested models, a dashboard and an AI chat" width="100%"></a>
+<h3><a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Data Platform</a></h3>
+I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
+<br><br>
+<b>Tools:</b> PostgreSQL, dbt, Docker, GitHub Actions, Streamlit, Local LLMs
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Liao993/aws-ecommerce-analytics"><img src="assets/cards/aws-ecommerce.svg" alt="1 or 2 star reviews: 9% of on-time orders, 68% of orders 4 to 7 days late" width="100%"></a>
 <h3><a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Analytics</a></h3>
 Does late delivery hurt reviews? This pipeline takes online orders from raw files to a dashboard that answers it, with quality checks along the way.
 <br><br>
-<img src="assets/chips/glue.svg" alt="AWS Glue" height="26">
-<img src="assets/chips/spark.svg" alt="Spark" height="26">
-<img src="assets/chips/redshift.svg" alt="Redshift" height="26">
-<img src="assets/chips/dbt.svg" alt="dbt" height="26">
-<img src="assets/chips/airflow.svg" alt="Airflow" height="26">
-<img src="assets/chips/great-expectations.svg" alt="Great Expectations" height="26">
-<img src="assets/chips/terraform.svg" alt="Terraform" height="26">
+<b>Tools:</b> AWS Glue, Spark, Redshift, dbt, Airflow, Great Expectations, Terraform
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro"><img src="assets/cards/hotel-bookings.svg" alt="Cancelled bookings: 19% within 30 days, 51% when booked more than 90 days ahead" width="100%"></a>
 <h3><a href="https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro">Hotel Bookings Pipeline</a></h3>
 Which bookings get cancelled? I modeled 119,000+ bookings to find out, with quality checks before and after the transformation.
 <br><br>
-<img src="assets/chips/bigquery.svg" alt="BigQuery" height="26">
-<img src="assets/chips/dbt.svg" alt="dbt" height="26">
-<img src="assets/chips/airflow.svg" alt="Airflow" height="26">
-<img src="assets/chips/soda.svg" alt="Soda" height="26">
+<b>Tools:</b> BigQuery, dbt, Airflow, Soda
 </td>
 </tr>
 <tr>
@@ -153,25 +119,21 @@ Which bookings get cancelled? I modeled 119,000+ bookings to find out, with qual
 <h3><a href="https://github.com/Liao993/fmcg-medallion-pipeline-databricks">FMCG Sales Lakehouse</a></h3>
 What happens to reporting when one company buys another? This project merges the new company's daily sales into the parent's monthly numbers.
 <br><br>
-<img src="assets/chips/databricks.svg" alt="Databricks" height="26">
-<img src="assets/chips/spark.svg" alt="Spark" height="26">
-<img src="assets/chips/delta-lake.svg" alt="Delta Lake" height="26">
-<img src="assets/chips/sql.svg" alt="SQL" height="26">
+<b>Tools:</b> Databricks, Spark, Delta Lake, SQL
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Liao993/airflow-bigquery-elt-pipeline"><img src="assets/cards/public-health.svg" alt="One million health records split into five country reports" width="100%"></a>
 <h3><a href="https://github.com/Liao993/airflow-bigquery-elt-pipeline">Public Health Pipeline</a></h3>
 One automated run loads 1M+ health records and builds reports for five countries at the same time.
 <br><br>
-<img src="assets/chips/bigquery.svg" alt="BigQuery" height="26">
-<img src="assets/chips/airflow.svg" alt="Airflow" height="26">
-<img src="assets/chips/google-cloud.svg" alt="Google Cloud" height="26">
-<img src="assets/chips/sql.svg" alt="SQL" height="26">
+<b>Tools:</b> BigQuery, Airflow, Google Cloud, SQL
 </td>
 </tr>
 </table>
 
-### More analysis and machine learning
+---
+
+## More analysis and machine learning
 
 | Project | What I found or built | Tools |
 | :--- | :--- | :--- |
@@ -180,6 +142,8 @@ One automated run loads 1M+ health records and builds reports for five countries
 | [Medical Insurance Costs](case-studies/machine-learning.md#medical-insurance-costs) | Smoking is the strongest cost driver (R² of 0.87) | R |
 | [Diabetes Risk](case-studies/machine-learning.md#diabetes-risk) | Four prediction models compared on clinical data | scikit-learn |
 | [Wine Quality](case-studies/machine-learning.md#wine-quality) | Predicting quality when some grades are rare | scikit-learn |
+
+---
 
 ## Writing
 
