@@ -1,11 +1,12 @@
-<img src="assets/banner.svg" alt="Hi, I'm Henry Liao. I turn messy data into numbers people can trust. An illustrated pipeline runs from collect to check, model and decide." width="100%">
+<img src="assets/banner.svg" alt="Hi, I'm Henry Liao. I turn messy data into numbers and AI people can trust. An illustrated pipeline runs from collect to check, model and decide." width="100%">
 
-**Analytics engineer, data engineer and data analyst in one.** I build the whole path, from raw files to a dashboard people can act on, and I write about what I learn along the way.
+**Analytics engineer, data engineer and data analyst in one.** I build the whole path, from raw files to dashboards and AI answers people can trust, and I write about what I learn along the way.
 
 <a href="https://www.linkedin.com/in/hn-liao"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="38"></a>
 <a href="https://medium.com/@lhungen"><img src="assets/links/medium.svg" alt="Medium" height="38"></a>
 <a href="https://substack.com/@ourdatajourney"><img src="assets/links/substack.svg" alt="Substack" height="38"></a>
-<a href="mailto:lhungen@gmail.com"><img src="assets/links/email.svg" alt="Email" height="38"></a>
+
+**Email:** `lhungen@gmail.com`
 
 ---
 
@@ -15,22 +16,24 @@
 <tr>
 <td width="33%" valign="top">
 <img src="assets/cards/data-engineering.svg" alt="Files flowing into a database" width="100%">
-<br><b>Data engineering</b><br>
+<br><br><b>Data engineering</b><br>
 I bring data from files, APIs and cloud storage into one place, automatically.
-<br><br><b>See it:</b><br><a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Pipeline</a>
 </td>
 <td width="33%" valign="top">
 <img src="assets/cards/analytics-engineering.svg" alt="Linked tables with a passed check" width="100%">
-<br><b>Analytics engineering</b><br>
-I turn raw tables into tested models, so everyone works from the same numbers.
-<br><br><b>See it:</b><br><a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Platform</a>
+<br><br><b>Analytics engineering</b><br>
+I turn raw tables into tested models that dashboards and AI can rely on.
 </td>
 <td width="33%" valign="top">
 <img src="assets/cards/data-analysis.svg" alt="A person reading a dashboard" width="100%">
-<br><b>Data analysis</b><br>
+<br><br><b>Data analysis</b><br>
 I find the answer in the data and show it in a clear dashboard.
-<br><br><b>See it:</b><br><a href="https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit">Bike Sales Dashboard</a>
 </td>
+</tr>
+<tr>
+<td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Pipeline</a></td>
+<td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Platform</a></td>
+<td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit">Bike Sales Dashboard</a></td>
 </tr>
 </table>
 
@@ -38,57 +41,15 @@ I find the answer in the data and show it in a clear dashboard.
 
 ## Skills
 
-<table>
-<tr>
-<td width="26%"><b>Languages</b></td>
-<td>
-<img src="assets/icons/sql.svg" alt="" width="20" height="20"> <img src="assets/icons/python.svg" alt="" width="20" height="20"> <img src="assets/icons/r.svg" alt="" width="20" height="20"> <img src="assets/icons/bash.svg" alt="" width="20" height="20"><br>
-SQL · Python · R · Bash
-</td>
-</tr>
-<tr>
-<td width="26%"><b>Pipelines</b></td>
-<td>
-<img src="assets/icons/airflow.svg" alt="" width="20" height="20"> <img src="assets/icons/spark.svg" alt="" width="20" height="20"> <img src="assets/icons/glue.svg" alt="" width="20" height="20"> <img src="assets/icons/pydantic.svg" alt="" width="20" height="20"><br>
-Airflow · Spark · AWS Glue · Pydantic
-</td>
-</tr>
-<tr>
-<td width="26%"><b>Modeling and testing</b></td>
-<td>
-<img src="assets/icons/dbt.svg" alt="" width="20" height="20"> <img src="assets/icons/modeling.svg" alt="" width="20" height="20"> <img src="assets/icons/great-expectations.svg" alt="" width="20" height="20"> <img src="assets/icons/soda.svg" alt="" width="20" height="20"><br>
-dbt · Data modeling · Great Expectations · Soda
-</td>
-</tr>
-<tr>
-<td width="26%"><b>Data warehouses</b></td>
-<td>
-<img src="assets/icons/postgresql.svg" alt="" width="20" height="20"> <img src="assets/icons/bigquery.svg" alt="" width="20" height="20"> <img src="assets/icons/redshift.svg" alt="" width="20" height="20"> <img src="assets/icons/databricks.svg" alt="" width="20" height="20"> <img src="assets/icons/delta-lake.svg" alt="" width="20" height="20"> <img src="assets/icons/duckdb.svg" alt="" width="20" height="20"><br>
-PostgreSQL · BigQuery · Redshift · Databricks · Delta Lake · DuckDB
-</td>
-</tr>
-<tr>
-<td width="26%"><b>Dashboards</b></td>
-<td>
-<img src="assets/icons/streamlit.svg" alt="" width="20" height="20"> <img src="assets/icons/tableau.svg" alt="" width="20" height="20"> <img src="assets/icons/power-bi.svg" alt="" width="20" height="20"> <img src="assets/icons/plotly.svg" alt="" width="20" height="20"> <img src="assets/icons/pandas.svg" alt="" width="20" height="20"><br>
-Streamlit · Tableau · Power BI · Plotly · Pandas
-</td>
-</tr>
-<tr>
-<td width="26%"><b>Cloud and DevOps</b></td>
-<td>
-<img src="assets/icons/aws.svg" alt="" width="20" height="20"> <img src="assets/icons/google-cloud.svg" alt="" width="20" height="20"> <img src="assets/icons/terraform.svg" alt="" width="20" height="20"> <img src="assets/icons/docker.svg" alt="" width="20" height="20"> <img src="assets/icons/github-actions.svg" alt="" width="20" height="20"><br>
-AWS · Google Cloud · Terraform · Docker · GitHub Actions
-</td>
-</tr>
-<tr>
-<td width="26%"><b>AI and machine learning</b></td>
-<td>
-<img src="assets/icons/local-llm.svg" alt="" width="20" height="20"> <img src="assets/icons/semantic-layer.svg" alt="" width="20" height="20"> <img src="assets/icons/llm-evaluation.svg" alt="" width="20" height="20"> <img src="assets/icons/scikit-learn.svg" alt="" width="20" height="20"><br>
-Local LLMs · Semantic layer · LLM evaluation · scikit-learn
-</td>
-</tr>
-</table>
+| Area | Skills |
+| :--- | :--- |
+| **Languages** | SQL, Python, R, Bash |
+| **Pipelines** | Airflow, Spark, AWS Glue, Pydantic |
+| **Modeling and testing** | dbt, Data modeling, Great Expectations, Soda |
+| **Data warehouses** | PostgreSQL, BigQuery, Redshift, Databricks, Delta Lake, DuckDB |
+| **Dashboards** | Streamlit, Tableau, Power BI, Plotly, Pandas |
+| **Cloud and DevOps** | AWS, Google Cloud, Terraform, Docker, GitHub Actions |
+| **AI and machine learning** | Local LLMs, Semantic layer, LLM evaluation, scikit-learn |
 
 ---
 
