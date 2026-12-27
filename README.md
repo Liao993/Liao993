@@ -63,7 +63,7 @@ I find the answer in the data and show it in a clear dashboard.
 </td>
 </tr>
 <tr>
-<td width="26%"><b>Data warehouses</b></td>
+<td width="26%"><b>Databases and warehouses</b></td>
 <td>
 <img src="assets/chips/postgresql.svg" alt="PostgreSQL" height="28">
 <img src="assets/chips/bigquery.svg" alt="BigQuery" height="28">
@@ -110,7 +110,7 @@ I find the answer in the data and show it in a clear dashboard.
 
 ### [Personal Finance Data Platform](https://github.com/Liao993/personal-finance-data-platform)
 
-I built this platform and use it every month to run my household finances. It reads bank statements, tests every number, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
+I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
 
 <p>
 <img src="assets/chips/postgresql.svg" alt="PostgreSQL" height="28">
@@ -139,7 +139,7 @@ Does late delivery hurt reviews? This pipeline takes online orders from raw file
 <td width="50%" valign="top">
 <a href="https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro"><img src="assets/cards/hotel-bookings.svg" alt="Cancelled bookings: 19% within 30 days, 51% when booked more than 90 days ahead" width="100%"></a>
 <h3><a href="https://github.com/Liao993/Hotel-Bookings-ELT-Data-Transformation-with-GCP-bigQuery-Airflow-and-Astro">Hotel Bookings Pipeline</a></h3>
-Which bookings get cancelled? I modeled 119,000+ bookings so the answer is one simple query away, and checked the data before and after.
+Which bookings get cancelled? I modeled 119,000+ bookings to find out, with quality checks before and after the transformation.
 <br><br>
 <img src="assets/chips/bigquery.svg" alt="BigQuery" height="26">
 <img src="assets/chips/dbt.svg" alt="dbt" height="26">
