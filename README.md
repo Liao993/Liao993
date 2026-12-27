@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" alt="Hi, I'm Henry Liao. I turn messy data into numbers and AI people can trust. An illustrated pipeline runs from collect to check, model and decide." width="100%">
+<img src="assets/banner.svg" alt="Hi, I'm Henry Liao. I turn messy data into trusted data for AI and business stakeholders. An illustrated pipeline runs from collect to check, model and decide." width="100%">
 
-**Analytics engineer, data engineer and data analyst in one.** I build the whole path, from raw files to dashboards and AI answers people can trust, and I write about what I learn along the way.
+**Analytics engineer, data engineer and data analyst in one.** I build the whole path, from raw files to trusted dashboards and AI models that answer from the same numbers, and I write about what I learn along the way.
 
 <a href="https://www.linkedin.com/in/hn-liao"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="38"></a>
 <a href="https://medium.com/@lhungen"><img src="assets/links/medium.svg" alt="Medium" height="38"></a>
@@ -43,13 +43,14 @@ I find the answer in the data and show it in a clear dashboard.
 
 | Area | Skills |
 | :--- | :--- |
-| **Languages** | SQL, Python, R, Bash |
-| **Pipelines** | Airflow, Spark, AWS Glue, Pydantic |
-| **Modeling and testing** | dbt, Data modeling, Great Expectations, Soda |
-| **Data warehouses** | PostgreSQL, BigQuery, Redshift, Databricks, Delta Lake, DuckDB |
-| **Dashboards** | Streamlit, Tableau, Power BI, Plotly, Pandas |
-| **Cloud and DevOps** | AWS, Google Cloud, Terraform, Docker, GitHub Actions |
-| **AI and machine learning** | Local LLMs, Semantic layer, LLM evaluation, scikit-learn |
+| **Languages** | SQL, Python (Pandas), R |
+| **Data pipelines** | ETL and ELT, incremental loading, orchestration (Airflow), Spark (PySpark) |
+| **Data modeling** | dbt, dimensional modeling, star schema, semantic layer |
+| **Data warehousing** | BigQuery, Redshift, Databricks, PostgreSQL |
+| **Data quality** | Automated testing, data validation, Great Expectations |
+| **BI and reporting** | Power BI, Tableau, Streamlit, dashboards, metric definitions |
+| **Cloud and DevOps** | AWS, Google Cloud, Git, CI/CD, Docker, Terraform |
+| **AI and machine learning** | LLM applications, LLM evaluation, scikit-learn |
 
 ---
 
