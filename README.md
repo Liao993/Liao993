@@ -42,43 +42,50 @@ I find the answer in the data and show it in a clear dashboard.
 <tr>
 <td width="26%"><b>Languages</b></td>
 <td>
-<img src="assets/icons/sql.svg" alt="" width="16" height="16">&nbsp;SQL &nbsp; <img src="assets/icons/python.svg" alt="" width="16" height="16">&nbsp;Python &nbsp; <img src="assets/icons/r.svg" alt="" width="16" height="16">&nbsp;R &nbsp; <img src="assets/icons/bash.svg" alt="" width="16" height="16">&nbsp;Bash
+<img src="assets/icons/sql.svg" alt="" width="20" height="20"> <img src="assets/icons/python.svg" alt="" width="20" height="20"> <img src="assets/icons/r.svg" alt="" width="20" height="20"> <img src="assets/icons/bash.svg" alt="" width="20" height="20"><br>
+SQL · Python · R · Bash
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Pipelines</b></td>
 <td>
-<img src="assets/icons/airflow.svg" alt="" width="16" height="16">&nbsp;Airflow &nbsp; <img src="assets/icons/spark.svg" alt="" width="16" height="16">&nbsp;Spark &nbsp; <img src="assets/icons/glue.svg" alt="" width="16" height="16">&nbsp;AWS&nbsp;Glue &nbsp; <img src="assets/icons/pydantic.svg" alt="" width="16" height="16">&nbsp;Pydantic
+<img src="assets/icons/airflow.svg" alt="" width="20" height="20"> <img src="assets/icons/spark.svg" alt="" width="20" height="20"> <img src="assets/icons/glue.svg" alt="" width="20" height="20"> <img src="assets/icons/pydantic.svg" alt="" width="20" height="20"><br>
+Airflow · Spark · AWS&nbsp;Glue · Pydantic
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Modeling and testing</b></td>
 <td>
-<img src="assets/icons/dbt.svg" alt="" width="16" height="16">&nbsp;dbt &nbsp; <img src="assets/icons/modeling.svg" alt="" width="16" height="16">&nbsp;Data&nbsp;modeling &nbsp; <img src="assets/icons/great-expectations.svg" alt="" width="16" height="16">&nbsp;Great&nbsp;Expectations &nbsp; <img src="assets/icons/soda.svg" alt="" width="16" height="16">&nbsp;Soda
+<img src="assets/icons/dbt.svg" alt="" width="20" height="20"> <img src="assets/icons/modeling.svg" alt="" width="20" height="20"> <img src="assets/icons/great-expectations.svg" alt="" width="20" height="20"> <img src="assets/icons/soda.svg" alt="" width="20" height="20"><br>
+dbt · Data&nbsp;modeling · Great&nbsp;Expectations · Soda
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Data warehouses</b></td>
 <td>
-<img src="assets/icons/postgresql.svg" alt="" width="16" height="16">&nbsp;PostgreSQL &nbsp; <img src="assets/icons/bigquery.svg" alt="" width="16" height="16">&nbsp;BigQuery &nbsp; <img src="assets/icons/redshift.svg" alt="" width="16" height="16">&nbsp;Redshift &nbsp; <img src="assets/icons/databricks.svg" alt="" width="16" height="16">&nbsp;Databricks &nbsp; <img src="assets/icons/delta-lake.svg" alt="" width="16" height="16">&nbsp;Delta&nbsp;Lake &nbsp; <img src="assets/icons/duckdb.svg" alt="" width="16" height="16">&nbsp;DuckDB
+<img src="assets/icons/postgresql.svg" alt="" width="20" height="20"> <img src="assets/icons/bigquery.svg" alt="" width="20" height="20"> <img src="assets/icons/redshift.svg" alt="" width="20" height="20"> <img src="assets/icons/databricks.svg" alt="" width="20" height="20"> <img src="assets/icons/delta-lake.svg" alt="" width="20" height="20"> <img src="assets/icons/duckdb.svg" alt="" width="20" height="20"><br>
+PostgreSQL · BigQuery · Redshift · Databricks · Delta&nbsp;Lake · DuckDB
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Dashboards</b></td>
 <td>
-<img src="assets/icons/streamlit.svg" alt="" width="16" height="16">&nbsp;Streamlit &nbsp; <img src="assets/icons/tableau.svg" alt="" width="16" height="16">&nbsp;Tableau &nbsp; <img src="assets/icons/power-bi.svg" alt="" width="16" height="16">&nbsp;Power&nbsp;BI &nbsp; <img src="assets/icons/plotly.svg" alt="" width="16" height="16">&nbsp;Plotly &nbsp; <img src="assets/icons/pandas.svg" alt="" width="16" height="16">&nbsp;Pandas
+<img src="assets/icons/streamlit.svg" alt="" width="20" height="20"> <img src="assets/icons/tableau.svg" alt="" width="20" height="20"> <img src="assets/icons/power-bi.svg" alt="" width="20" height="20"> <img src="assets/icons/plotly.svg" alt="" width="20" height="20"> <img src="assets/icons/pandas.svg" alt="" width="20" height="20"><br>
+Streamlit · Tableau · Power&nbsp;BI · Plotly · Pandas
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Cloud and DevOps</b></td>
 <td>
-<img src="assets/icons/aws.svg" alt="" width="16" height="16">&nbsp;AWS &nbsp; <img src="assets/icons/google-cloud.svg" alt="" width="16" height="16">&nbsp;Google&nbsp;Cloud &nbsp; <img src="assets/icons/terraform.svg" alt="" width="16" height="16">&nbsp;Terraform &nbsp; <img src="assets/icons/docker.svg" alt="" width="16" height="16">&nbsp;Docker &nbsp; <img src="assets/icons/github-actions.svg" alt="" width="16" height="16">&nbsp;GitHub&nbsp;Actions
+<img src="assets/icons/aws.svg" alt="" width="20" height="20"> <img src="assets/icons/google-cloud.svg" alt="" width="20" height="20"> <img src="assets/icons/terraform.svg" alt="" width="20" height="20"> <img src="assets/icons/docker.svg" alt="" width="20" height="20"> <img src="assets/icons/github-actions.svg" alt="" width="20" height="20"><br>
+AWS · Google&nbsp;Cloud · Terraform · Docker · GitHub&nbsp;Actions
 </td>
 </tr>
 <tr>
 <td width="26%"><b>AI and machine learning</b></td>
 <td>
-<img src="assets/icons/local-llm.svg" alt="" width="16" height="16">&nbsp;Local&nbsp;LLMs &nbsp; <img src="assets/icons/semantic-layer.svg" alt="" width="16" height="16">&nbsp;Semantic&nbsp;layer &nbsp; <img src="assets/icons/llm-evaluation.svg" alt="" width="16" height="16">&nbsp;LLM&nbsp;evaluation &nbsp; <img src="assets/icons/scikit-learn.svg" alt="" width="16" height="16">&nbsp;scikit-learn
+<img src="assets/icons/local-llm.svg" alt="" width="20" height="20"> <img src="assets/icons/semantic-layer.svg" alt="" width="20" height="20"> <img src="assets/icons/llm-evaluation.svg" alt="" width="20" height="20"> <img src="assets/icons/scikit-learn.svg" alt="" width="20" height="20"><br>
+Local&nbsp;LLMs · Semantic&nbsp;layer · LLM&nbsp;evaluation · scikit&#8209;learn
 </td>
 </tr>
 </table>
