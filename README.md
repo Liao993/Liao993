@@ -50,42 +50,42 @@ SQL · Python · R · Bash
 <td width="26%"><b>Pipelines</b></td>
 <td>
 <img src="assets/icons/airflow.svg" alt="" width="20" height="20"> <img src="assets/icons/spark.svg" alt="" width="20" height="20"> <img src="assets/icons/glue.svg" alt="" width="20" height="20"> <img src="assets/icons/pydantic.svg" alt="" width="20" height="20"><br>
-Airflow · Spark · AWS&nbsp;Glue · Pydantic
+Airflow · Spark · AWS Glue · Pydantic
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Modeling and testing</b></td>
 <td>
 <img src="assets/icons/dbt.svg" alt="" width="20" height="20"> <img src="assets/icons/modeling.svg" alt="" width="20" height="20"> <img src="assets/icons/great-expectations.svg" alt="" width="20" height="20"> <img src="assets/icons/soda.svg" alt="" width="20" height="20"><br>
-dbt · Data&nbsp;modeling · Great&nbsp;Expectations · Soda
+dbt · Data modeling · Great Expectations · Soda
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Data warehouses</b></td>
 <td>
 <img src="assets/icons/postgresql.svg" alt="" width="20" height="20"> <img src="assets/icons/bigquery.svg" alt="" width="20" height="20"> <img src="assets/icons/redshift.svg" alt="" width="20" height="20"> <img src="assets/icons/databricks.svg" alt="" width="20" height="20"> <img src="assets/icons/delta-lake.svg" alt="" width="20" height="20"> <img src="assets/icons/duckdb.svg" alt="" width="20" height="20"><br>
-PostgreSQL · BigQuery · Redshift · Databricks · Delta&nbsp;Lake · DuckDB
+PostgreSQL · BigQuery · Redshift · Databricks · Delta Lake · DuckDB
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Dashboards</b></td>
 <td>
 <img src="assets/icons/streamlit.svg" alt="" width="20" height="20"> <img src="assets/icons/tableau.svg" alt="" width="20" height="20"> <img src="assets/icons/power-bi.svg" alt="" width="20" height="20"> <img src="assets/icons/plotly.svg" alt="" width="20" height="20"> <img src="assets/icons/pandas.svg" alt="" width="20" height="20"><br>
-Streamlit · Tableau · Power&nbsp;BI · Plotly · Pandas
+Streamlit · Tableau · Power BI · Plotly · Pandas
 </td>
 </tr>
 <tr>
 <td width="26%"><b>Cloud and DevOps</b></td>
 <td>
 <img src="assets/icons/aws.svg" alt="" width="20" height="20"> <img src="assets/icons/google-cloud.svg" alt="" width="20" height="20"> <img src="assets/icons/terraform.svg" alt="" width="20" height="20"> <img src="assets/icons/docker.svg" alt="" width="20" height="20"> <img src="assets/icons/github-actions.svg" alt="" width="20" height="20"><br>
-AWS · Google&nbsp;Cloud · Terraform · Docker · GitHub&nbsp;Actions
+AWS · Google Cloud · Terraform · Docker · GitHub Actions
 </td>
 </tr>
 <tr>
 <td width="26%"><b>AI and machine learning</b></td>
 <td>
 <img src="assets/icons/local-llm.svg" alt="" width="20" height="20"> <img src="assets/icons/semantic-layer.svg" alt="" width="20" height="20"> <img src="assets/icons/llm-evaluation.svg" alt="" width="20" height="20"> <img src="assets/icons/scikit-learn.svg" alt="" width="20" height="20"><br>
-Local&nbsp;LLMs · Semantic&nbsp;layer · LLM&nbsp;evaluation · scikit&#8209;learn
+Local LLMs · Semantic layer · LLM evaluation · scikit-learn
 </td>
 </tr>
 </table>
