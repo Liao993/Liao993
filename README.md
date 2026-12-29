@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/hn-liao"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="38"></a>
 <a href="https://medium.com/@lhungen"><img src="assets/links/medium.svg" alt="Medium" height="38"></a>
-<a href="https://substack.com/@ourdatajourney"><img src="assets/links/substack.svg" alt="Substack" height="38"></a>
+<a href="https://ourdatajourney.substack.com"><img src="assets/links/substack.svg" alt="Substack" height="38"></a>
 
 **Email:** `lhungen@gmail.com`
 
