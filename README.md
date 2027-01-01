@@ -31,7 +31,7 @@ I find the answer in the data and show it in a clear dashboard.
 </td>
 </tr>
 <tr>
-<td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/aws-ecommerce-analytics">AWS E-Commerce Pipeline</a></td>
+<td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/trippilot">TripPilot Travel Platform</a></td>
 <td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Platform</a></td>
 <td valign="top"><b>See it:</b> <a href="https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit">Bike Sales Dashboard</a></td>
 </tr>
@@ -126,10 +126,8 @@ One automated run loads 1M+ health records and builds reports for five countries
 | Project | What I found or built | Tools |
 | :--- | :--- | :--- |
 | [Bike Sales Dashboard](https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit) | Interactive view of 100,000 sales by customer, year and region | Streamlit, Plotly |
-| [Employee Performance](https://github.com/Liao993/Employment_Performance_SQL) | Job title relates to pay far more than education does | SQL, DuckDB |
 | [Medical Insurance Costs](case-studies/machine-learning.md#medical-insurance-costs) | Smoking is the strongest cost driver (R² of 0.87) | R |
 | [Diabetes Risk](case-studies/machine-learning.md#diabetes-risk) | Four prediction models compared on clinical data | scikit-learn |
-| [Wine Quality](case-studies/machine-learning.md#wine-quality) | Predicting quality when some grades are rare | scikit-learn |
 
 ---
 
