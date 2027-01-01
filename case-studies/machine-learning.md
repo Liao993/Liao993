@@ -1,6 +1,6 @@
 # Machine learning case studies
 
-Three projects whose notebooks live on Kaggle and Google Colab. [Back to profile](https://github.com/Liao993)
+Two projects whose notebooks live on Kaggle and Google Colab. [Back to profile](https://github.com/Liao993)
 
 ## Medical insurance costs
 
@@ -28,15 +28,3 @@ Three projects whose notebooks live on Kaggle and Google Colab. [Back to profile
 - Overall performance was moderate. Most of the value was in the data preparation.
 
 [Notebook on Colab](https://colab.research.google.com/drive/1mM-oo4YoXVHM2xjdiDBpSEOyeF1jKp1K?usp=sharing) · [Dataset](https://www.kaggle.com/datasets/mathchi/diabetes-data-set)
-
-## Wine quality
-
-**Question:** Can physicochemical properties predict whether a wine is beginner, classical or premium?
-
-**Approach:** Feature engineering, normalization and five models, with learning curves to check for overfitting. Most wines are "classical", so I used precision-recall curves and confusion matrices alongside AUC.
-
-**Findings**
-- The models did well on the majority class and struggled with beginner and premium wines.
-- On data this imbalanced, one headline score hides the failures. Per-class metrics show them.
-
-[Notebook on Colab](https://colab.research.google.com/drive/1cIBDG-QFIVyOnrkeh1nHxrTSu4jz0FnO?usp=sharing)
