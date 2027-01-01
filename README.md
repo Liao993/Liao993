@@ -60,7 +60,7 @@ I find the answer in the data and show it in a clear dashboard.
 
 ### [Personal Finance Data Platform](https://github.com/Liao993/personal-finance-data-platform)
 
-**Manage your money and investments in one place: what you spend, what you save, and how your portfolio is doing.** I built this platform and use it to run my own finances. Upload a bank statement, see clear dashboards, and ask questions in plain English. It runs privately on my own computer.
+**Manage your money and investments in one place: what you spend, what you save, and how your portfolio is doing.** I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
 
 | Role | What I built |
 | :--- | :--- |
