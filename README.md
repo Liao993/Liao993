@@ -54,18 +54,28 @@ I find the answer in the data and show it in a clear dashboard.
 
 ---
 
-## Featured projects
+## Project highlight
+
+<a href="https://github.com/Liao993/personal-finance-data-platform"><img src="assets/cards/personal-finance.svg" alt="Bank statements flow into a database, tested models, a dashboard and an AI chat" width="100%"></a>
+
+### [Personal Finance Data Platform](https://github.com/Liao993/personal-finance-data-platform)
+
+**Manage your money and investments in one place: what you spend, what you save, and how your portfolio is doing.** I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
+
+| Role | What I built |
+| :--- | :--- |
+| **Data engineering** | Loads PDFs, web forms, a Google Sheet and online prices, and checks every statement against its printed total |
+| **Analytics engineering** | Turns raw tables into 28 dbt models, with business rules written down and tested |
+| **Business intelligence** | Shows where the money went and how much was saved, with one clear definition per metric |
+| **AI engineering** | Answers questions offline with a small local model that never makes up an amount |
+
+**Tools:** Python, PostgreSQL, dbt, MetricFlow, Streamlit, Docker, GitHub Actions, Local LLMs
+
+---
+
+## More projects
 
 <table>
-<tr>
-<td colspan="2">
-<a href="https://github.com/Liao993/personal-finance-data-platform"><img src="assets/cards/personal-finance.svg" alt="Bank statements flow into a database, tested models, a dashboard and an AI chat" width="100%"></a>
-<h3><a href="https://github.com/Liao993/personal-finance-data-platform">Personal Finance Data Platform</a></h3>
-I built this platform and use it every month to run my household finances. It reads bank statements, runs automated checks on the data, shows where the money goes, and answers questions through a private AI chat that runs on my own computer.
-<br><br>
-<b>Tools:</b> PostgreSQL, dbt, Docker, GitHub Actions, Streamlit, Local LLMs
-</td>
-</tr>
 <tr>
 <td colspan="2">
 <a href="https://github.com/Liao993/trippilot"><img src="assets/cards/trippilot.svg" alt="Rental listings and train stations from 60 cities go through raw, clean and ready layers to show how close each rental is to a train. An AI travel assistant comes next" width="100%"></a>
